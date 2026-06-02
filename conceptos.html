@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conceptos Básicos - Historia de la Web</title>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+  <h1> Historia de la Web</h1>
+  <nav>
+    <ul>
+      <li><a href="historia_web.html"> Inicio</a></li>
+      <li><a href="conceptos.html" class="active"> Conceptos</a></li>
+      <li><a href="estructura.html">Estructura</a></li>
+      <li><a href="partes.html">Partes</a></li>
+      <li><a href="desarrollo.html">Desarrollo Histórico</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <div class="caja-intro">
+    <h2>Conceptos Básicos de la Web</h2>
+    <p>Para entender cómo funciona la web, primero hay que conocer los términos principales. Aquí están los más importantes:</p>
+  </div>
+
+  <div class="caja-azul">
+    <h2>Internet vs. Web</h2>
+    <p><strong>Internet</strong> es la red global de redes: la infraestructura física de cables, satélites, routers y servidores que conecta millones de dispositivos en todo el mundo. Nació en los años 60 como ARPANET, un proyecto militar de Estados Unidos.</p>
+    <p><strong>La Web (World Wide Web)</strong> es un sistema de información que funciona <em>sobre</em> Internet. Es un conjunto de páginas y documentos conectados mediante hiperenlaces. La inventó Tim Berners-Lee en 1989.</p>
+    <p>Dicho de otra manera: Internet es la autopista, la Web es uno de los vehículos que circula por ella (junto al correo electrónico, FTP, streaming, etc.).</p>
+    <div class="dato-curioso">El primer servidor web del mundo fue una computadora NeXT en el CERN, Suiza. Tim Berners-Lee le pegó una nota que decía: "Esta máquina es un servidor. ¡NO LA APAGUES!"</div>
+  </div>
+
+  <div class="caja-verde">
+    <h2>Conceptos clave</h2>
+
+    <h3>URL (Uniform Resource Locator)</h3>
+    <p>Es la dirección de una página web. Tiene varias partes: <code>https://www.ejemplo.com/pagina?id=1</code></p>
+    <table>
+      <tr><th>Parte</th><th>Ejemplo</th><th>¿Qué es?</th></tr>
+      <tr><td>Protocolo</td><td>https://</td><td>Reglas de comunicación (HTTP o HTTPS)</td></tr>
+      <tr><td>Dominio</td><td>www.ejemplo.com</td><td>Nombre del sitio web</td></tr>
+      <tr><td>Ruta</td><td>/pagina</td><td>Sección o archivo específico</td></tr>
+      <tr><td>Parámetros</td><td>?id=1</td><td>Información adicional para el servidor</td></tr>
+    </table>
+
+    <h3>HTTP / HTTPS</h3>
+    <p><strong>HTTP</strong> (HyperText Transfer Protocol) es el protocolo que define cómo se envían y reciben páginas web entre el navegador y el servidor. <strong>HTTPS</strong> es la versión segura: cifra los datos para que nadie los pueda interceptar. El candado 🔒 que ves en el navegador indica que una página usa HTTPS.</p>
+
+    <h3>HTML (HyperText Markup Language)</h3>
+    <p>Es el lenguaje de marcado que define la <strong>estructura</strong> y el <strong>contenido</strong> de una página web. Usa etiquetas como <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;img&gt;</code>, etc. No es un lenguaje de programación, es un lenguaje de marcado.</p>
+
+    <h3>CSS (Cascading Style Sheets)</h3>
+    <p>Controla la <strong>apariencia visual</strong> de la página: colores, tipografía, espaciado, animaciones. Separa el contenido (HTML) de la presentación (CSS).</p>
+
+    <h3>JavaScript</h3>
+    <p>Es el lenguaje de programación de la web. Permite que las páginas sean <strong>interactivas y dinámicas</strong>: validar formularios, mostrar/ocultar elementos, actualizar contenido sin recargar la página, etc.</p>
+
+    <h3>Navegador (Browser)</h3>
+    <p>Programa que interpreta HTML, CSS y JavaScript para mostrar páginas web. Los más usados son Chrome, Firefox, Safari y Edge. Su función principal es enviar peticiones a servidores y renderizar las respuestas.</p>
+
+    <h3>Servidor Web</h3>
+    <p>Computadora (o programa) que almacena y entrega páginas web cuando alguien las solicita. Los servidores más populares son Apache, Nginx y Microsoft IIS.</p>
+
+    <h3>DNS (Domain Name System)</h3>
+    <p>Es como la "guía telefónica" de Internet. Traduce nombres de dominio (como <em>google.com</em>) en direcciones IP numéricas (como 142.250.80.46) que los servidores entienden.</p>
+
+    <h3>IP (Internet Protocol)</h3>
+    <p>Número único que identifica cada dispositivo en Internet. Hay dos versiones: IPv4 (ej: 192.168.1.1) e IPv6 (ej: 2001:db8::1), creada porque las IPv4 se agotaron.</p>
+
+    <div class="dato-curioso">Cada vez que escribes una URL, tu computadora primero consulta un servidor DNS para saber a qué IP mandar la solicitud. Este proceso tarda menos de 1 milisegundo.</div>
+  </div>
+
+  <div class="caja-amarilla">
+    <h2>Resumen de términos</h2>
+    <table>
+      <tr><th>Término</th><th>Significado</th><th>Para qué sirve</th></tr>
+      <tr><td>HTML</td><td>HyperText Markup Language</td><td>Estructura del contenido</td></tr>
+      <tr><td>CSS</td><td>Cascading Style Sheets</td><td>Apariencia visual</td></tr>
+      <tr><td>JS</td><td>JavaScript</td><td>Interactividad y lógica</td></tr>
+      <tr><td>URL</td><td>Uniform Resource Locator</td><td>Dirección de una página</td></tr>
+      <tr><td>HTTP/S</td><td>HyperText Transfer Protocol (Secure)</td><td>Comunicación cliente-servidor</td></tr>
+      <tr><td>DNS</td><td>Domain Name System</td><td>Traducir nombres a IPs</td></tr>
+      <tr><td>IP</td><td>Internet Protocol</td><td>Identificar dispositivos</td></tr>
+      <tr><td>WWW</td><td>World Wide Web</td><td>Sistema de páginas interconectadas</td></tr>
+    </table>
+  </div>
+
+</main>
+
+<footer>
+  <p>Trabajo de clase — Desarrollo Web 2026 🖥️</p>
+</footer>
+
+</body>
+</html>

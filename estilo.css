@@ -1,0 +1,283 @@
+/* hecho por mi :) */
+/* esto es para que se vea bonito */
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Oswald:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Neue', cursive;
+    background-color: #e8f4f8;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+}
+
+/* ----- HEADER ----- */
+header {
+    background-color: #036b2b;
+    color: white;
+    padding: 20px 15px 10px;
+    text-align: center;
+    border-bottom: 5px solid #ffd700;
+}
+
+header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.8em;
+    margin: 0 0 5px 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    font-size: 1em;
+    margin: 0 0 15px;
+    color: #c8f0d0;
+    font-style: italic;
+}
+
+/* ----- NAVEGACION ----- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav ul li a {
+    display: inline-block;
+    background-color: #045c25;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 0.95em;
+    border: 2px solid #ffd700;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #ffd700;
+    color: #222;
+    border-color: #fff;
+}
+
+/* ----- MAIN ----- */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* cajas generales */
+.caja-intro,
+.caja-amarilla,
+.caja-verde,
+.caja-azul,
+.caja-roja,
+.caja-morada {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-left: 7px solid #036b2b;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.1);
+}
+
+.caja-amarilla {
+    border-left-color: #ffc107;
+    background-color: #fffde7;
+}
+
+.caja-azul {
+    border-left-color: #1565c0;
+    background-color: #e3f2fd;
+}
+
+.caja-roja {
+    border-left-color: #c62828;
+    background-color: #fff3f3;
+}
+
+.caja-morada {
+    border-left-color: #6a1b9a;
+    background-color: #f3e5f5;
+}
+
+.caja-verde {
+    border-left-color: #2e7d32;
+    background-color: #f1f8e9;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #036b2b;
+    font-size: 1.6em;
+    margin-top: 0;
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 8px;
+}
+
+h3 {
+    font-family: 'Oswald', sans-serif;
+    color: #444;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* listas */
+.lista-temas {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-temas li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+    font-size: 1.05em;
+}
+
+.lista-temas li:last-child {
+    border-bottom: none;
+}
+
+.lista-temas a {
+    color: #036b2b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lista-temas a:hover {
+    text-decoration: underline;
+}
+
+/* tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95em;
+}
+
+table th {
+    background-color: #036b2b;
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+table td {
+    padding: 9px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+table tr:hover {
+    background-color: #e8f5e9;
+}
+
+/* imagenes */
+.img-principal {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 20px auto 5px;
+    border: 4px solid #036b2b;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 6px;
+    border: 3px solid #bbb;
+    margin-top: 10px;
+}
+
+/* linea del tiempo */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+    border-left: 4px solid #036b2b;
+    margin-top: 15px;
+}
+
+.timeline-item {
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    width: 14px;
+    height: 14px;
+    background: #ffd700;
+    border: 3px solid #036b2b;
+    border-radius: 50%;
+    position: absolute;
+    left: -40px;
+    top: 4px;
+}
+
+.timeline-anio {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1em;
+    color: #036b2b;
+    font-weight: 600;
+}
+
+/* nota de dato curioso */
+.dato-curioso {
+    background-color: #fff9c4;
+    border: 2px solid #f9a825;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 15px 0;
+    font-size: 0.95em;
+}
+
+.dato-curioso::before {
+    content: "💡 Dato curioso: ";
+    font-weight: bold;
+    color: #e65100;
+}
+
+/* version badge */
+.badge {
+    display: inline-block;
+    background-color: #036b2b;
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85em;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    background-color: #036b2b;
+    color: #c8f0d0;
+    text-align: center;
+    padding: 14px;
+    margin-top: 40px;
+    font-size: 0.9em;
+    border-top: 4px solid #ffd700;
+}
